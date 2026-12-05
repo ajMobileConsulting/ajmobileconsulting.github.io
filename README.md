@@ -1,4 +1,9 @@
-# Astro Starter Kit: Portfolio
+# ajmobileconsulting.github.io
+
+Lou's developer portfolio for Digital Done 4 You, built with Astro. Work in progress:
+see [docs/OVERVIEW.md](docs/OVERVIEW.md) for status.
+
+## Built from the Astro portfolio starter
 
 ```sh
 npm create astro@latest -- --template portfolio
@@ -28,3 +33,8 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Docs
+
+- [Overview](docs/OVERVIEW.md) - what it is and its status
+- [Roadmap](docs/ROADMAP.md) - no active work
